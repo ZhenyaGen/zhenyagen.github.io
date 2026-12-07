@@ -30,21 +30,9 @@ jobs:
         run: |
           files=(
             .nojekyll
-            README.md
             index.html
-            en/index.html
             ozon/index.html
-            ZhenyaGen/index.html
-            basket-monitor-privacy.html
-            checkinn-privacy.html
-            doverka-privacy.html
-            pervichka/privacy.html
-            podpisant/privacy.html
-            privacy-policy.html
             img/avatar-square.jpg
-            img/hero-award.jpg
-            img/moose-card-back.jpg
-            img/moose-card.jpg
           )
           public_dir="$RUNNER_TEMP/pages"
           mkdir -p "$public_dir"
